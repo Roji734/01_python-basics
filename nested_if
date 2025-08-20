@@ -1,0 +1,149 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "e097c3b6-dbd7-4e52-824d-58f543099175",
+   "metadata": {},
+   "source": [
+    "# Nested if_1"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6eb9d6a0-548e-40b2-9982-b6428c9eab64",
+   "metadata": {},
+   "source": [
+    "## ATM Machine Basic Flow Program"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "id": "a4511c1f-db1e-49c9-80d1-196b164794e3",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "welcome to the SBI Bank\n"
+     ]
+    },
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "select the following statement (Withdraw (press w), Balance entry(press B), Statement check(press S)) w\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "you are selected withdraw option\n"
+     ]
+    },
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Please select your account type(current (Press c) savings(Press s)): s\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"welcome to the SBI Bank\")\n",
+    "check=input(\"select the following statement (Withdraw (press w), Balance entry(press B), Statement check(press S))\").upper()\n",
+    "if check=='W':\n",
+    "    print(\"you are selected withdraw option\")\n",
+    "    check_1=input(\"Please select your account type(current (Press c) savings(Press s)):\").upper()\n",
+    "    if check_1=='s':\n",
+    "        pin=1305\n",
+    "        amount=4000\n",
+    "        print(\"you're selected savings account\")\n",
+    "        Amount=int(input(\"enter ypur withdraw amount: \"))\n",
+    "        pin =int(input(\"enter your 4-digit pin number: \"))\n",
+    "        if pin==pin:\n",
+    "            print(\"your PIN number is valid\")\n",
+    "            if Amount>amount:\n",
+    "                print(f\"insufficient balance your have {amount}\")\n",
+    "            else:\n",
+    "                print(f\"you have sucessfully withdraw your amount the balnce amount in your account is:(amount - Amount) \")\n",
+    "        else:\n",
+    "            print(f\"{Pin} your pin number is invalid\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6498cea6-dd6b-447f-9854-f7e0f35065bb",
+   "metadata": {},
+   "source": [
+    "## Curren a/c basic flow"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "1df75edc-d5ff-4ca1-92a5-466f5864558c",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "welcome to SBI Loan\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"welcome to SBI Loan\")\n",
+    "check = input(\"select your account type (current (press C),savings (press S)):\").upper()\n",
+    "if check == 'C':\n",
+    "    print(\"you are selected current account option\")\n",
+    "    check_1=input(\"please enter you want loan yes (press y)or no (press n):\"))\n",
+    "    if check_1=='y':\n",
+    "        age=int(input(\"enter your age\")):\n",
+    "        if age>=25:\n",
+    "            print(\"you are eligible for loan\")\n",
+    "        else:\n",
+    "            print(\"not eligible\")\n",
+    "        salary=int(input(\"enter yuour salary\")\n",
+    "        if salary>=60000:\n",
+    "            print(\"you are eligble for loan\")\n",
+    "        else:\n",
+    "             print(\"not eligible\")\n",
+    "    else:\n",
+    "        print(\"Thank You\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "a792b791-d328-443d-b304-8c551ba5b2da",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}

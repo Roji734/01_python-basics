@@ -1,0 +1,85 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "3aa33e9f-994c-410a-843a-3f81497b2658",
+   "metadata": {},
+   "source": [
+    "# Nested if\n",
+    "## leap year check up"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "076f5732-1d78-425d-a909-e1aff768356b",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "enter your year 2030\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "non leap year not divisible by 4\n"
+     ]
+    }
+   ],
+   "source": [
+    "year=int(input(\"enter your year\"))\n",
+    "if(year%4==0):\n",
+    "    if(year%100==0):\n",
+    "        if(year%400==0):\n",
+    "            print(f\"{year}is dividbile 4,100,400\")\n",
+    "        else:\n",
+    "            print(f\"{year}non leap year is divisible by 4,100 not by 400\")\n",
+    "    else:\n",
+    "        print(f\"{year}the leap year is divisible by 4\")\n",
+    "else:\n",
+    "    print(\"non leap year not divisible by 4\") "
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "77762d4b-a445-486e-838d-d6eab2bc2696",
+   "metadata": {},
+   "source": [
+    "# ATM Basic Flow program"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "53fd1120-929a-4362-b20c-a984bdc81953",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
